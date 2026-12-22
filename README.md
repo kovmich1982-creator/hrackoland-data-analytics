@@ -8,6 +8,13 @@ Autor: Michal Kováč
 
 [Otevřít funkční dashboard](https://kovmich1982-creator.github.io/hrackoland-data-analytics/)
 
+## Modelový e-shop Hračkoland
+
+[Otevřít funkční e-shop Hračkoland](https://hrackoland-svet-radosti.kov-mich-1982.chatgpt.site)
+
+Modelový e-shop s produktovým katalogem,
+nákupním košíkem a nákupním asistentem Čiko.
+
 ## O projektu
 
 Analýza modelových prodejních dat e-shopu s hračkami.
